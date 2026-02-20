@@ -12,6 +12,7 @@ Biases (W&B)**, and tune hyperparameters using **W&B Sweeps**.
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
+```
 
 ## Results (best run)
 Best hyperparameters (via W&B sweep):
@@ -22,5 +23,8 @@ Best hyperparameters (via W&B sweep):
 Final run metrics:
 - test_acc = 0.9780
 - test_loss = 0.07046
+
+W&B project: https://wandb.ai/julia_vz/ai-starter-kit-mnist  
+Best run: https://wandb.ai/julia_vz/ai-starter-kit-mnist/runs/smv23jsi 
 
 
